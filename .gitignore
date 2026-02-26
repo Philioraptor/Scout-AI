@@ -26,10 +26,16 @@ yarn-debug.log*
 yarn-error.log*
 
 # local env files
-.env*.local
+.env.test.local
+/.next
+/.env.local
+/.env*.local
+
+# Vercel
+/.vercel
 
 # vercel
-.vercel
+/.vercel
 
 # typescript
 *.tsbuildinfo
