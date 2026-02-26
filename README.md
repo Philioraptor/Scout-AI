@@ -2,6 +2,9 @@
 
 ScoutAI is an AI-powered investor intelligence CRM designed to help venture capitalists, market researchers, and analysts evaluate startups utilizing live web intelligence.
 
+## Links
+-Link to the website: "https://scout-ai-five.vercel.app/companies"
+
 ## Features
 - **Company Index**: Browse and filter a dataset of companies across multiple dimensions (sector, stage, geography, proprietary thesis score).
 - **AI Enrichment**: Instantly extract intelligence from a company's web footprint using Jina AI (for web scraping) and Google Gemini (for data extraction), turning unstructured content into actionable signals.
